@@ -1,0 +1,2 @@
+- Unity Hub 
+- Unity stable 2018.1.2
